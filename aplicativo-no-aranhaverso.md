@@ -16,14 +16,7 @@
 (placeholder do link irado)
 
 ## Quarta tela:
-###  Enredo
-  
-
-
-(placeholder do link irado)
-
-## Quinta tela:  
-### Lore do firme
+### História do Filme
 
 A lore de Homem-Aranha no Aranhaverso acompanha Miles Morales, um adolescente do Brooklyn que ganha superpoderes após ser picado por uma aranha geneticamente modificada. Pouco tempo depois, ele testemunha o Homem-Aranha de sua dimensão, o herói Peter Parker, ser assassinado pelo vilão Rei do Crime (Wilson Fisk). O Rei do Crime construiu o Colisor, um perigoso acelerador de partículas, com o objetivo de trazer de volta sua falecida esposa e filho de uma realidade paralela. No entanto, o mau funcionamento desse experimento gera graves fendas no tecido do multiverso.
 
