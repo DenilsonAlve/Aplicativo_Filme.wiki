@@ -1,5 +1,5 @@
 ## Primeira tela:  
-### butãos das outras telas
+### botões das outras telas
   
 ## Segunda tela: 
 ### Elenco
