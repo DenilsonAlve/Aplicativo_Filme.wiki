@@ -1,3 +1,4 @@
+# CONTEÚDO DO APLICATIVO
 ## Primeira tela:  
 
 ### Capa do filme
@@ -39,6 +40,16 @@ _Link da wiki dos dubladores logo abaixo de seus nomes_
 
 _Link das fontes das curiosidades_
 
+1. 
+
+2. 
+
+3. 
+
+4. 
+
+5.  
+
 ## Quarta tela:
 ### História do Filme
 
@@ -49,3 +60,5 @@ Antes de morrer, o Peter Parker original entrega a Miles uma chave eletrônica c
 Enquanto tenta aprender a controlar suas novas habilidades, Miles descobre com choque que seu amado tio, Aaron Davis, trabalha para o Rei do Crime sob o manto do vilão Gatuno. Ao descobrir que o novo herói mascarado é seu próprio sobrinho, Aaron se recusa a cumprir a ordem de matá-lo e acaba sendo assassinado pelo Rei do Crime como punição por sua desobediência. Inicialmente isolado e deixado para trás pelos outros Aranhas por causa de sua falta de experiência e controle emocional, Miles supera o luto pelo tio, personaliza seu traje com tinta spray preta e vermelha e realiza o icônico "salto de fé" de um arranha-céu, dominando finalmente seus poderes.
 
 Na batalha final que ocorre sob o acelerador de partículas, Miles ressurge completamente transformado em herói. Ele se junta ao grupo de variantes, ajuda a derrotar os capangas do Rei do Crime e envia cada um dos heróis de volta para suas respectivas dimensões natais. Por fim, Miles derrota Wilson Fisk em um confronto direto e destrói o Colisor de uma vez por todas, assumindo oficialmente o posto de único e definitivo Homem-Aranha protetor de sua realidade.
+
+# WIDGETS
