@@ -1,19 +1,43 @@
 ## Primeira tela:  
-### botões das outras telas
+
+### Capa do filme
+
+* _botão para a página do enredo_
+* _botão para a página do elenco_
+* _botão para a página da curiosidades_
+
   
 ## Segunda tela: 
-### Elenco
+### Elenco Principal (Dublagem)
 
+_Imagem dos dubladores originais logo acima dos nomes e seus respectivos papéis_
 
+_Link da wiki dos dubladores logo abaixo de seus nomes_
 
-(placeholder do link irado)
+* Shameik Moore - Miles Morales
+* Jake Johnson - Peter B. Parker
+* Hailee Steinfeld - Gwen Stacy
+* Mahershala Ali - Uncle Aaron
+* Brian Tyree Henry - Jefferson Davis
+* Lily Tomlin - Tia May
+* Luna Lauren Velez - Rio Morales
+* Nicolas Cage - Spider-Man Noir
+* Kimiko Glenn - Peni Parker
+* Liev Schreiber - Wilson Fisk / The Kingpin
+* Kathryn Hahn - Doc Ock
+* Jorma Taccone - Green Goblin
+* Joaquín Cosío - Scorpion
+* Marvin "Krondon" Jones III - Tombstone
+* Chris Pine - Peter Parker / Spider-Man
+* Zoë Kravitz - Mary Jane
+* Lake Bell - Vanessa Fisk
+* Stan Lee - Stan Lee
+* Oscar Isaac - Spider-Man 2099
 
 ## Terceira tela:
 ### Curiosidades
 
-
-
-(placeholder do link irado)
+_Link das fontes das curiosidades_
 
 ## Quarta tela:
 ### História do Filme
@@ -25,5 +49,3 @@ Antes de morrer, o Peter Parker original entrega a Miles uma chave eletrônica c
 Enquanto tenta aprender a controlar suas novas habilidades, Miles descobre com choque que seu amado tio, Aaron Davis, trabalha para o Rei do Crime sob o manto do vilão Gatuno. Ao descobrir que o novo herói mascarado é seu próprio sobrinho, Aaron se recusa a cumprir a ordem de matá-lo e acaba sendo assassinado pelo Rei do Crime como punição por sua desobediência. Inicialmente isolado e deixado para trás pelos outros Aranhas por causa de sua falta de experiência e controle emocional, Miles supera o luto pelo tio, personaliza seu traje com tinta spray preta e vermelha e realiza o icônico "salto de fé" de um arranha-céu, dominando finalmente seus poderes.
 
 Na batalha final que ocorre sob o acelerador de partículas, Miles ressurge completamente transformado em herói. Ele se junta ao grupo de variantes, ajuda a derrotar os capangas do Rei do Crime e envia cada um dos heróis de volta para suas respectivas dimensões natais. Por fim, Miles derrota Wilson Fisk em um confronto direto e destrói o Colisor de uma vez por todas, assumindo oficialmente o posto de único e definitivo Homem-Aranha protetor de sua realidade.
-
-(placeholder do link irado)
