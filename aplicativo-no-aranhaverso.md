@@ -114,7 +114,7 @@ Na batalha final que ocorre sob o acelerador de partículas, Miles ressurge comp
 
 # WIDGETS
 
-## Widgets utilizados
+## Widgets (que provavelmente serão) utilizados
 
 1. Text
 
@@ -123,3 +123,11 @@ Na batalha final que ocorre sob o acelerador de partículas, Miles ressurge comp
 3. Scroll
 
 4. Elevated Button
+
+5. Icon
+
+6. Container
+
+7. Align
+
+8. Center
