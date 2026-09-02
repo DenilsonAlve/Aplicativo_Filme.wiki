@@ -1,9 +1,24 @@
+# INTRODUÇÃO
+
+Um aplicativo simples com 4 páginas diferentes: 
+
+* Home
+* História
+* Elenco
+* Curiosidades;
+
+A home terá 3 botões, um pra cada página de conteúdo.
+
+Todas as páginas terão um botão para voltar para a Home.
+
+Os nomes dos atores na página Elenco serão clicáveis com links que redirecionam o usuário para a página do IMDb de cada ator.
+
 # CONTEÚDO DO APLICATIVO
 ## Primeira tela:  
 
 ### Capa do filme
 
-* _botão para a página do enredo_
+* _botão para a página da história_
 * _botão para a página do elenco_
 * _botão para a página da curiosidades_
 
@@ -14,6 +29,8 @@
 _Imagem dos dubladores originais logo acima dos nomes e seus respectivos papéis_
 
 _Link da wiki dos dubladores logo abaixo de seus nomes_
+
+_Botão para voltar para a home page no final da página_
 
 * Shameik Moore - Miles Morales
 * Jake Johnson - Peter B. Parker
@@ -42,7 +59,7 @@ _Link das fontes das curiosidades_
 
 [Curiosidades sobre sobre Homem-Aranha no Aranhaverso, disponível no Disney+](https://www.disney.com.br/novidades/curiosidades-sobre-sobre-homem-aranha-no-aranhaverso-disponivel-no-disney-plus)
 
-
+_Botão para voltar para a home page no final da página_
 
 ***
 
@@ -85,6 +102,8 @@ Já Sally Field, de O Espetacular Homem-Aranha, foi indicada três vezes, vencen
 ## Quarta tela:
 ### História do Filme
 
+_Botão para voltar para a home page no final da página_
+
 A lore de Homem-Aranha no Aranhaverso acompanha Miles Morales, um adolescente do Brooklyn que ganha superpoderes após ser picado por uma aranha geneticamente modificada. Pouco tempo depois, ele testemunha o Homem-Aranha de sua dimensão, o herói Peter Parker, ser assassinado pelo vilão Rei do Crime (Wilson Fisk). O Rei do Crime construiu o Colisor, um perigoso acelerador de partículas, com o objetivo de trazer de volta sua falecida esposa e filho de uma realidade paralela. No entanto, o mau funcionamento desse experimento gera graves fendas no tecido do multiverso.
 
 Antes de morrer, o Peter Parker original entrega a Miles uma chave eletrônica capaz de destruir a máquina antes que ela colapse a realidade. É a partir do primeiro disparo do Colisor que cinco variantes do herói de outras dimensões são puxadas para a Nova York de Miles. O grupo é composto por Peter B. Parker, um herói decadente, divorciado e desanimado que acaba virando o mentor relutante de Miles, Gwen Stacy, uma jovem heroína ágil e habilidosa de um mundo invertido, Homem-Aranha Noir, um detetive durão vindo diretamente de um universo em preto e branco dos anos 1930, Peni Parker, uma garota que pilota um robô tecnológico através de uma conexão psíquica, e Porco-Aranha, uma caricatura humorística no estilo dos desenhos animados clássicos.
@@ -92,3 +111,15 @@ Antes de morrer, o Peter Parker original entrega a Miles uma chave eletrônica c
 Enquanto tenta aprender a controlar suas novas habilidades, Miles descobre com choque que seu amado tio, Aaron Davis, trabalha para o Rei do Crime sob o manto do vilão Gatuno. Ao descobrir que o novo herói mascarado é seu próprio sobrinho, Aaron se recusa a cumprir a ordem de matá-lo e acaba sendo assassinado pelo Rei do Crime como punição por sua desobediência. Inicialmente isolado e deixado para trás pelos outros Aranhas por causa de sua falta de experiência e controle emocional, Miles supera o luto pelo tio, personaliza seu traje com tinta spray preta e vermelha e realiza o icônico "salto de fé" de um arranha-céu, dominando finalmente seus poderes.
 
 Na batalha final que ocorre sob o acelerador de partículas, Miles ressurge completamente transformado em herói. Ele se junta ao grupo de variantes, ajuda a derrotar os capangas do Rei do Crime e envia cada um dos heróis de volta para suas respectivas dimensões natais. Por fim, Miles derrota Wilson Fisk em um confronto direto e destrói o Colisor de uma vez por todas, assumindo oficialmente o posto de único e definitivo Homem-Aranha protetor de sua realidade.
+
+# WIDGETS
+
+## Widgets utilizados
+
+1. Text
+
+2. Image
+
+3. Scroll
+
+4. Elevated Button
